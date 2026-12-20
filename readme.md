@@ -61,3 +61,8 @@ NovelAI插件：https://bot.novelai.dev/<br>
 （以下网址，需要科学上网，直接下载人设png图片文件放入插件根目录下的PNGfile文件，使用oob.Metadata，就会自动生成基础人设文件）<br>
 https://www.characterhub.org/<br>
 https://booru.plus/+pygmalion<br>
+
+
+## No Claude 许可
+
+本版本项目整体采用 [No Claude Copyleft 1.0](LICENSE.txt)。这是基于 GPLv3 的自定义源码可见许可，不是未经修改的 GPLv3。旧版本的既有授权与第三方材料的独立许可不变。
